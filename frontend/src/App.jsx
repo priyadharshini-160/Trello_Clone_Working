@@ -1,7 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react'
 import { Plus, Search, MoreHorizontal, CalendarDays, LayoutGrid, Pencil, Trash2, X, Check, PanelLeft, Sparkles } from 'lucide-react'
-
-const API = 'http://127.0.0.1:5000/api'
+const API = 'https://trello-clone-backend-7d19.onrender.com/api'
 const labels = ['General', 'Work', 'Learning', 'Urgent', 'Done']
 const emptyForm = { title: '', description: '', label: 'General', due_date: '' }
 
